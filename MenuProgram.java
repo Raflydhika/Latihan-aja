@@ -80,6 +80,7 @@ class tampilkanKelas{
             System.out.println("1. SD");
             System.out.println("2. SMP");
             System.out.println("3. SMA");
+            System.out.println("4. Keluar");
             System.out.println("0. Keluar");
             System.out.print("Pilih menu: ");        
         }
