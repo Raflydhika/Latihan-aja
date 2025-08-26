@@ -96,3 +96,12 @@ class cetakHello{
         System.out.println("<====== DI PROGRAM ANOMALI HEHE======>");
     }
 }
+
+class anomali{
+    public void tuntungSahur(){
+        System.out.println("TUNGTUNG SAHUR");
+        System.out.println("BALERINA CAPPUCINA");
+        System.out.println("YANTO YANTO ");
+
+    }
+}
