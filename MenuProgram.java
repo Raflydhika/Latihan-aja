@@ -92,5 +92,7 @@ class cetakHello{
     public void sambutan(){
         System.out.println("<====== HELLO SELAMAT DATANG ======>");
         System.out.println("<====== DI PROGRAM ANOMALI ======>");
+        System.out.println("<====== DI PROGRAM ANOMALI ======>");
+        System.out.println("<====== DI PROGRAM ANOMALI HEHE======>");
     }
 }
